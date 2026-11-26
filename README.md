@@ -3,8 +3,7 @@
 > **Em desenvolvimento (versão 0.x).** A biblioteca já é usada no Projeto SALAD, mas os nomes de
 > funções e parâmetros ainda podem mudar entre versões. As mudanças ficam no [`CHANGELOG.md`](CHANGELOG.md).
 
-Biblioteca do laboratório GRAPHID (Universidade Federal Fluminense), desenvolvida no Projeto SALAD (processo CNPq 446162/2023–0),
-para explorar e processar dados de chuva e umidade do solo baixados do Cemaden, vindos da
+Biblioteca desenvolvida no âmbito do Projeto SALAD (processo CNPq 446162/2023–0), pelo laboratório GRAPHID (Universidade Federal Fluminense), para explorar e processar dados de chuva e umidade do solo baixados do Cemaden, vindos da
 Plataforma de Entrega de Dados (PED) ou do mapa interativo. É um trabalho independente, **sem vínculo
 com o Cemaden**.
 
