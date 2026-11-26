@@ -3,7 +3,7 @@
 > **Em desenvolvimento (versão 0.x).** A biblioteca já é usada no Projeto SALAD, mas os nomes de
 > funções e parâmetros ainda podem mudar entre versões. As mudanças ficam no [`CHANGELOG.md`](CHANGELOG.md).
 
-Biblioteca do laboratório GRAPHID (Universidade Federal Fluminense), desenvolvida no Projeto SALAD,
+Biblioteca do laboratório GRAPHID (Universidade Federal Fluminense), desenvolvida no Projeto SALAD (processo CNPq 446162/2023–0),
 para explorar e processar dados de chuva e umidade do solo baixados do Cemaden, vindos da
 Plataforma de Entrega de Dados (PED) ou do mapa interativo. É um trabalho independente, **sem vínculo
 com o Cemaden**.
@@ -216,7 +216,7 @@ Em palavras:
   empiricamente aos dados de Petrópolis.
   *Nota:* a queda simultânea (3 ou mais profundidades caindo no mesmo instante) está entre as
   falhas por um critério empírico, sem referência publicada: é um padrão identificado pelo autor
-  em anos de trabalho com estes dados. A 3 m de profundidade o solo não perde água em minutos, e
+  ao ter trabalhado com estes dados. A 3 m de profundidade o solo não perde água em minutos, e
   a queda conjunta é a assinatura de uma falha elétrica. Quem preferir tratá-la como suspeita
   pode usar `'nenhuma'` e excluir o que quiser com `excluir_periodos`.
 - **Limiares são parâmetros**, com padrão, justificativa e referência em [`docs/regras.md`](docs/regras.md).
@@ -228,16 +228,6 @@ Em palavras:
 - **Limite.** A chuva é diagnosticada uma estação por vez: falhas de transmissão são detectadas,
   mas um pluviômetro que transmite e registra menos do que choveu não é.
 
-## Como citar
-
-Se a pluvigeo for útil no seu trabalho, cite-a. Os dados de citação estão em
-[`CITATION.cff`](CITATION.cff); no GitHub, o botão "Cite this repository" gera a referência.
-
-> Cereto, A. N. V. (2026). *pluvigeo: diagnóstico de integridade, ajuste da resolução temporal e
-> plotagem de dados de chuva e umidade do solo do Cemaden* (versão 0.1.0). GRAPHID, Universidade
-> Federal Fluminense.
-
-Cite também o Cemaden como fonte dos dados.
 
 ## Isenção de responsabilidade
 
